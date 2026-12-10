@@ -1,0 +1,104 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@300;400;500;700");
+
+body {
+  background-color:antiquewhite;
+  font-family:'Courier New', Courier, monospace;
+  font-size:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  line-height:normal;
+
+}
+
+h1{font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size:xx-large;
+  line-height: 28px;
+}
+
+h2{font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size:medium;
+  line-height: 28px;
+}
+
+
+h3,h4{
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size:small;
+  line-height: 28px;
+}
+
+a{
+  color:cornflowerblue;
+  text-decoration: dashed;
+}
+
+.fa-brands:hover{
+  color: blueviolet;
+}
+
+img{
+  border-radius: 15px;
+  margin:35px;
+
+}
+.foto {
+  background: antiquewhite;
+  padding: 15px;
+  border: 20px solid lightgrey;
+  border-radius: 15px;
+  text-align: center;
+
+}
+.fa-instagram,
+.fa-github {
+  font-size: 40px;
+}
+
+/* ---------- Responsive ---------- */
+
+.container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 960px) {
+  /* Bildschirm < 960px */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Bildschirm < 720px */
+  .container {
+    width: 500px;
+  }
+
+  .foto {
+    border-width: 10px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Bildschirm < 540px */
+  .container {
+    width: 90%;
+  }
+
+  h1 {
+    font-size: x-large;
+  }
+
+  img {
+    margin: 15px 0;
+  }
+
+  .foto {
+    padding: 10px;
+    border-width: 5px;
+  }
+}
